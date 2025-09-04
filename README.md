@@ -1,4 +1,6 @@
 # ESP32 IoT Dashboard
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Issues](https://img.shields.io/github/issues/aezzahir/esp32-iot-dashboard)](https://github.com/aezzahir/esp32-iot-dashboard/issues)
 
 📊 Real-time IoT monitoring system built with **ESP32**, **FastAPI**, **PostgreSQL**, **React (Vite)**, and **Docker Compose**.
 This project demonstrates how to collect sensor data from an ESP32 board and visualize it live on a web dashboard.
@@ -140,6 +142,10 @@ After flashing ESP32 and running `docker compose up`, open:
 👉 [http://localhost:5173](http://localhost:5173)
 
 You’ll see a real-time line chart updating with potentiometer values.
+
+![Live Dashboard](docs/dashboard.png)
+x[![Watch the demo](docs/dashboard.png)](docs/demo.mov)
+
 
 ---
 
