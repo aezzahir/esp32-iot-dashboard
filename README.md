@@ -1,9 +1,9 @@
 # ESP32 IoT Dashboard
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Issues](https://img.shields.io/github/issues/aezzahir/esp32-iot-dashboard)](https://github.com/aezzahir/esp32-iot-dashboard/issues)
+[![Issues](https://img.shields.io/github/issues/aezzahir/ESP32-LIVE-SENSOR)](https://github.com/aezzahir/ESP32-LIVE-SENSOR/issues)
 
-📊 Real-time IoT monitoring system built with **ESP32**, **FastAPI**, **PostgreSQL**, **React (Vite)**, and **Docker Compose**.
-This project demonstrates how to collect sensor data from an ESP32 board and visualize it live on a web dashboard.
+📊 Real-time IoT condition-monitoring system built with **ESP32**, **FastAPI**, **PostgreSQL**, **React (Vite)**, and **Docker Compose**.
+This project demonstrates an end-to-end pipeline: collect sensor data on an ESP32 board, ingest it through a REST API, store it, and visualize it live on a web dashboard.
 
 ---
 
@@ -24,7 +24,7 @@ This project demonstrates how to collect sensor data from an ESP32 board and vis
 
 * 💻 **Frontend (React + Recharts + Vite)**
 
-  * Real-time line chart of potentiometer values.
+  * Real-time line chart of sensor values.
   * Auto-fetch last N metrics and subscribe to live updates.
   * Responsive UI with modern design.
 
@@ -72,8 +72,8 @@ esp32-iot/
 ### 1. Clone & setup
 
 ```bash
-git clone https://github.com/<your-username>/esp32-iot.git
-cd esp32-iot
+git clone https://github.com/aezzahir/ESP32-LIVE-SENSOR.git
+cd ESP32-LIVE-SENSOR
 ```
 
 ### 2. Configure environment
@@ -141,20 +141,26 @@ After flashing ESP32 and running `docker compose up`, open:
 
 👉 [http://localhost:5173](http://localhost:5173)
 
-You’ll see a real-time line chart updating with potentiometer values.
+You'll see a real-time line chart updating with sensor values.
 
 ![Live Dashboard](docs/dashboard.png)
-x[![Watch the demo](docs/dashboard.png)](docs/demo.mov)
-
+[![Watch the demo](docs/dashboard.png)](docs/demo.mov)
 
 ---
 
 ## 🚀 Use Cases
 
-* IoT Proof-of-Concepts for clients.
-* Real-time sensor dashboards.
-* Teaching/demoing FastAPI + React + Docker integrations.
-* Portfolio project for freelancing (Upwork, Fiverr, etc.).
+* Machine condition monitoring: stream vibration, temperature, or other health indicators from equipment.
+* Real-time sensor dashboards and IoT proof-of-concepts.
+* Foundation for edge-to-cloud predictive maintenance pipelines.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Support vibration/temperature sensors alongside the ADC input
+- [ ] Online anomaly detection on the incoming stream (rolling statistics)
+- [ ] Alerting when a monitored metric drifts out of its healthy band
 
 ---
 
